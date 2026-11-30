@@ -486,3 +486,10 @@ html[dir="rtl"] .language-option{text-align:start}
 @media(prefers-reduced-motion:reduce){
  .tour-card,.tour-image img,.circle-arrow {transition:none!important;transform:none!important;}
 }
+
+/* Client pricing update: accessible two-person minimum explanation. */
+.tour-card-body .tour-minimum-note{display:flex;align-items:flex-start;gap:7px;color:#755330;font-size:11px;line-height:1.5;min-height:0;margin:2px 0 6px;padding:9px 10px;border:1px solid #ebdac2;background:#fff7e9;border-radius:9px;}
+.tour-minimum-note svg{width:15px;height:15px;flex-shrink:0;margin-top:1px;}
+.min-guests-notice{margin-block:12px 10px;}
+.solo-transfer-live,.min-guests-checkout{color:#73532d!important;background:#fff8e9;border:1px solid #eedec5;border-radius:8px;padding:9px 12px;margin-top:9px;line-height:1.55;}
+@media(max-width:640px){.tour-card-body .tour-minimum-note{font-size:11px;padding:8px 10px;margin:3px 0 8px;}.min-guests-notice{align-items:flex-start;}}
