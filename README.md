@@ -94,3 +94,7 @@ Vertical whitespace between page sections has been reduced moderately across des
 
 ### Multilingual update (22 Nov 2026)
 Added Russian, French, Polish, Czech, Finnish, Danish, Swedish and Norwegian Bokmål to the original English, German and Arabic. The translations are packaged into 8 JSON files plus a static runtime bundle and are available on all 12 pages. This is a client preview with one shared path per page and runtime language switching; production multilingual SEO should use locale-specific URLs and metadata in WordPress.
+
+
+## Update — 1 December 2026
+Two-seater buggy (€100 per vehicle assumed), four-seater buggy (€150 per vehicle assumed), actual client Jeep image, dedicated homepage section and 11-language support. See DECEMBER_1_BUGGY_JEEP_UPDATE_AR.md.
